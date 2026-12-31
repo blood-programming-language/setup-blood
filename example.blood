@@ -1,0 +1,14 @@
+namespace blood_setup_smoke
+
+/// Compiler smoke test for the action.
+pub fn toolchain_smoke() -> u64 {
+    6 * 7
+}
+
+pub fn main() -> u8 {
+    if toolchain_smoke() == 42 { 0 } else { 1 }
+}
+
+test "example contract" {
+    assert toolchain_smoke() == 42
+}
