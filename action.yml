@@ -1,0 +1,8 @@
+name: Set up Blood 0.0.28 (community)
+description: Installs the checksum-pinned official Linux x86-64 compiler
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        sh "$GITHUB_ACTION_PATH/setup.sh"

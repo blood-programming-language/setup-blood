@@ -1,0 +1,12 @@
+# setup-blood
+
+> Pinned Linux x86-64 Blood toolchain installation action. Independent community local candidate, not released.
+
+## Reference
+- [README](README.md)
+- [Implementation](setup.sh)
+- [Agent skill](skills/setup-blood/SKILL.md)
+- [Security](SECURITY.md)
+
+## Scope
+Compiler archive digest pinned; GitHub-hosted action run pending; Windows/macOS unsupported by this action.
