@@ -1,0 +1,26 @@
+name: Blood compiler contract
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  blood-contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install compiler prerequisites
+        run: sudo apt-get update && sudo apt-get install -y clang lld
+      - uses: ./
+      - name: Verify pinned toolchain
+        run: blood --version | grep -E '^blood 0\.0\.28 '
+      - name: Check, test, lint
+        run: blood check && blood test && blood lint
+      - name: Build and smoke test
+        run: |
+          blood build -o "$RUNNER_TEMP/blood-demo"
+          "$RUNNER_TEMP/blood-demo"
