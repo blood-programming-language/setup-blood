@@ -1,12 +1,13 @@
 # setup-blood
 
-> Pinned Linux x86-64 Blood toolchain installation action. Independent community local candidate, not released.
+> Checksum-pinned Linux x86-64 Blood 0.0.28 composite action. Independent experimental community project.
 
 ## Reference
 - [README](README.md)
 - [Implementation](setup.sh)
+- [Manifest](package.blood)
 - [Agent skill](skills/setup-blood/SKILL.md)
 - [Security](SECURITY.md)
 
 ## Scope
-Compiler archive digest pinned; GitHub-hosted action run pending; Windows/macOS unsupported by this action.
+Linux x86-64 only. Requires the toolchain prerequisites and online access or a trusted local archive.

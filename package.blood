@@ -1,0 +1,7 @@
+Package {
+    name: "blood_setup_smoke"
+    version: "0.2.1"
+    entry: "blood_setup_smoke.main"
+    toolchain: "0.0.28"
+    caps: []
+}
